@@ -1,0 +1,19 @@
+# Built with https://github.com/rollchains/spawn
+configs/logs.json
+dist/
+build/
+testnet/*/binary
+
+# Create cosmos app
+web/
+
+.env
+
+universalClient/coverage.out
+*.db
+*.db-shm
+*.db-wal
+*.DS_Store
+# TSS data directory
+tss-data/
+local-native/data/

@@ -1,0 +1,49 @@
+{
+  "chain": "eip155:97",
+  "public_rpc_url": "https://bsc-testnet-rpc.publicnode.com",
+  "vm_type": 1,
+  "gateway_address": "0x44aFFC61983F4348DdddB886349eb992C061EaC0",
+  "block_confirmation": {
+    "fast_inbound": 0,
+    "standard_inbound": 1
+  },
+  "gas_oracle_fetch_interval": "30s",
+  "gateway_methods": [
+    {
+      "name": "sendFunds",
+      "identifier": "0x65f4dbe1",
+      "event_identifier": "0xd9074957cd6846aa1b09b2e676dac3b9cdeecabd643cabd3d0a0f41e2acd1c50",
+      "confirmation_type": 1
+    },
+    {
+      "name": "addFunds",
+      "identifier": "0xf9bfe8a7",
+      "event_identifier": "0xb28f49668e7e76dc96d7aabe5b7f63fecfbd1c3574774c05e8204e749fd96fbd",
+      "confirmation_type": 2
+    },
+    {
+      "name": "executeUniversalTx",
+      "identifier": "0x",
+      "event_identifier": "0xb31071202ec8043435b593e33693894ef14a9106ba62dbbe3766932931c2b01d",
+      "confirmation_type": 1
+    },
+    {
+      "name": "revertUniversalTx",
+      "identifier": "0x",
+      "event_identifier": "0x9e72774545963e176bcb028d615b6cc68fbd4601393cd6ef50b2704c3b332eb6",
+      "confirmation_type": 1
+    }
+  ],
+  "vault_methods": [
+    {
+      "name": "finalizeUniversalTx",
+      "identifier": "0x",
+      "event_identifier": "0xb689a5db58af5de77bfea50b6d5844e1c1aeed8b24edd7996a9f8b18ac133819",
+      "confirmation_type": 1
+    }
+  ],
+  "enabled": {
+    "isInboundEnabled": true,
+    "isOutboundEnabled": true
+  }
+}

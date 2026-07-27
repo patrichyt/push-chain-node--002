@@ -1,0 +1,95 @@
+{
+  "log_level": 1,
+  "log_format": "console",
+  "log_sampler": false,
+  "push_chain_id": "localchain_9000-1",
+  "push_chain_grpc_urls": [
+    "localhost:9090"
+  ],
+  "push_valoper_address": "pushvaloper1vzuw2x3k2ccme70zcgswv8d88kyc07grdpvw3e",
+  "tss_p2p_private_key_hex": "0101010101010101010101010101010101010101010101010101010101010101",
+  "tss_password": "defaultpassword",
+  "tss_p2p_listen": "/ip4/0.0.0.0/tcp/39000",
+  "config_refresh_interval_seconds": 60,
+  "max_retries": 3,
+  "query_server_port": 8080,
+  "keyring_backend": "test",
+  "key_check_interval": 30,
+  "chain_configs": {
+    "eip155:11155111": {
+      "rpc_urls": [
+        "https://sepolia.drpc.org",
+        "https://0xrpc.io/sep"
+      ],
+      "cleanup_interval_seconds": 1800,
+      "retention_period_seconds": 43200,
+      "event_polling_interval_seconds": 5,
+      "gas_price_interval_seconds": 60,
+      "gas_price_markup_percent": 0,
+      "event_start_from": 9084430
+    },
+    "eip155:421614": {
+      "rpc_urls": [
+        "https://endpoints.omniatech.io/v1/arbitrum/sepolia/public"
+      ],
+      "cleanup_interval_seconds": 1800,
+      "retention_period_seconds": 43200,
+      "event_polling_interval_seconds": 5,
+      "gas_price_interval_seconds": 60,
+      "gas_price_markup_percent": 10,
+      "event_start_from": 203887665
+    },
+    "eip155:84532": {
+      "rpc_urls": [
+        "https://sepolia.base.org"
+      ],
+      "cleanup_interval_seconds": 1800,
+      "retention_period_seconds": 43200,
+      "event_polling_interval_seconds": 5,
+      "gas_price_interval_seconds": 60,
+      "gas_price_markup_percent": 0,
+      "event_start_from": 32257378
+    },
+    "eip155:97": {
+      "rpc_urls": [
+        "https://binance.llamarpc.com"
+      ],
+      "cleanup_interval_seconds": 1800,
+      "retention_period_seconds": 43200,
+      "event_polling_interval_seconds": 5,
+      "gas_price_interval_seconds": 60,
+      "gas_price_markup_percent": 0,
+      "event_start_from": 68905309
+    },
+    "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1": {
+      "rpc_urls": [
+        "https://api.devnet.solana.com"
+      ],
+      "cleanup_interval_seconds": 7200,
+      "retention_period_seconds": 172800,
+      "event_polling_interval_seconds": 5,
+      "gas_price_interval_seconds": 30,
+      "gas_price_markup_percent": 0,
+      "event_start_from": 403697270,
+      "protocol_alt": "6AdUqeKQMapkoMXP3wJ7FrjYfVreqaD7bq3HZyZEn8kN",
+      "token_alts": {
+        "G2ZLaRhpohW23KTEX3fBjZXtNTFFwemqCaWWnWVTj4TB": "BBx5byj5YABPyiEv2DmT7yNM8A51tAaQFHfCQgxuKBeV",
+        "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU": "An9R3Bm5DA1s4hW784fSwtKiUdYS8E3HLTAeJtHDEr7",
+        "49FaRFR7TJrjujGCqxVRKhyUgTpi5wQjqAurwd7fMMk1": "92YQrMwzg2um9r2XscRt94xe5b4vY6H3asMsgFqen4y9",
+        "EiXDnrAg9ea2Q6vEPV7E5TpTU1vh41jcuZqKjU5Dc4ZF": "7QeSTLdxwf8PWawyWU2P9UK7KB6uu48Cefspz9wsCvsv"
+      }
+    },
+    "push_42101-1": {
+      "cleanup_interval_seconds": 1800,
+      "retention_period_seconds": 43200,
+      "event_polling_interval_seconds": 5,
+      "event_start_from": 100000
+    },
+    "localchain_9000-1": {
+      "cleanup_interval_seconds": 1800,
+      "retention_period_seconds": 43200,
+      "event_polling_interval_seconds": 5,
+      "event_start_from": 100000
+    }
+  }
+}
